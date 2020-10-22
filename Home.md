@@ -47,23 +47,26 @@
 كما يمكنك تدريب النظام لزيادة دقة فهمه لما يقصده السائل، كما سيرد معنا لاحقا في هذه المقالة.
 خدمةwit.ai مجانية و متاحة للجميع.
 
+بعد ان تسجل حسابا في خدمة wit.ai اشرع في إنشاء تطبيق جديد "New App"
+
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%207.37.04%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%207.37.04%20PM.png)
 
-بعد ان تسجل حسابا في خدمة wit.ai اشرع في إنشاء تطبيق جديد "New App"
+اختر اسما لتطبيقك ، كل ما يهم انه اسم لم يستخدم من قبل على منصة wit.ai و بالحروف اللاتينية
+
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.05.30%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.05.30%20PM.png)
 
-اختر اسما لتطبيقك ، كل ما يهم انه اسم لم يستخدم من قبل على منصة wit.ai و بالحروف اللاتينية
 
 ستظهر صفحة "Train Your App"
 هنا سنقوم بتدريب التطبيق على العبارات التي نتوقع ان يستخدمها العملاء في أسئلتهم Utterances
 
 
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.10.16%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.10.16%20PM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.17.22%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.17.22%20PM.png)
 
-لكي نفهم معا هذه الصفحة لنراجع معا ما هو هدفنا هنا ، نحن نريد ان "ندرب" wit.ai  على ان يتعرف على  ما يكتبه او ينطقه العميل ، و يستنتج ما الذي يقصده العميل ، هل يسأل عن الوقت ، هل يسأل عن مسافة؟ كما يستخلص التفاصيل التي تجعل من بحثنا عن اجابة اكثر دقة. إذا كما نرى في الرسم التوضيحي أدناه :
 
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.29.46%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.29.46%20AM.png)
+لكي نفهم معا هذه الصفحة لنراجع معا ما هو هدفنا هنا ، نحن نريد ان "ندرب" wit.ai  على ان يتعرف على  ما يكتبه او ينطقه العميل ، و يستنتج ما الذي يقصده العميل ، هل يسأل عن الوقت ، هل يسأل عن مسافة؟ كما يستخلص التفاصيل التي تجعل من بحثنا عن اجابة اكثر دقة. إذا كما نرى في الرسم التوضيحي أدناه 👍 
+
+![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%201.47.52%20PM.png)
 
 ### _**Utterance**_
  هي نماذج  من ما نتوقع ان يسألنا اياه العميل مثل "ما هي المسافة بين مسقط و الكويت؟"
@@ -75,7 +78,7 @@
   و هي التفاصيل ، مسقط هي  Entity من نوع "موقع جغرافي" ، و كذلك "الكويت" هي Entity و من نوع "موقع".
 
 
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.51%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.51%20AM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%201.47.19%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%201.47.19%20PM.png)
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png)
 
@@ -85,12 +88,19 @@
 
 الان لن تواجهنا اي مشكلة في اتباع الخطوات التالية في ادخال النماذج و تدريب تطبيقنا.
 
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.17.22%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.17.22%20PM.png)
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.10.16%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.10.16%20PM.png)
+
 [<img src="_" width="30%"/>](_)
 
 [<img src="_" width="30%"/>](_)
+
+
 [<img src="_" width="30%"/>](_)
-[<img src="_" width="30%"/>](_)[<img src="_" width="30%"/>](_)
+
+
+[<img src="_" width="30%"/>](_)
+[<img src="_" width="30%"/>](_)
 
 (Step by step screen shots)
 
