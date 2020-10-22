@@ -64,7 +64,7 @@
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.17.22%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.17.22%20PM.png)
 
 
-لكي نفهم معا هذه الصفحة لنراجع معا ما هو هدفنا هنا ، نحن نريد ان "ندرب" wit.ai  على ان يتعرف على  ما يكتبه او ينطقه العميل ، و يستنتج ما الذي يقصده العميل ، هل يسأل عن الوقت ، هل يسأل عن مسافة؟ كما يستخلص التفاصيل التي تجعل من بحثنا عن اجابة اكثر دقة. إذا كما نرى في الرسم التوضيحي أدناه 👍 
+لكي نفهم معا هذه الصفحة لنراجع معا ما هو هدفنا هنا ، نحن نريد ان "ندرب" wit.ai  على ان يتعرف على  ما يكتبه او ينطقه العميل ، و يستنتج ما الذي يقصده العميل ، هل يسأل عن الوقت ، هل يسأل عن مسافة؟ كما يستخلص التفاصيل التي تجعل من بحثنا عن اجابة اكثر دقة. إذا كما نرى في الرسم التوضيحي أدناه :
 
 ![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%201.47.52%20PM.png)
 
@@ -77,38 +77,65 @@
 ### _**Entities**_
   و هي التفاصيل ، مسقط هي  Entity من نوع "موقع جغرافي" ، و كذلك "الكويت" هي Entity و من نوع "موقع".
 
+كذلك هو الحال حينما يسأل العميل عن الوقت لموقع جغرافي يحدده بالإسم
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%201.47.19%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%201.47.19%20PM.png)
 
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png)
-
 هكذا عرفنا ما تحتاجه منصة wit.ai كي تتدرب على فهم أسئلة العملاء ، بالطبع كلما زادت النماذج التي ندخلها لتدريب التطبيق كلما زادت قدرة تطبيق wit.ai على استنتاج ما يقصده العميل. 
 
-ملاحظة : منصة wit.ai تدعم اكثر من ١٣٠ لغة من ضمنها الأسئلة باللغة العربية ، الا ان هذا الدعم ما زال في المرحلة التجريبية بيتا ، لذلك سنتعامل في هذه التطبيق مع الاسئلة باللغة الانجليزية .
+> ### ملاحظة : منصة wit.ai تدعم اكثر من ١٣٠ لغة من ضمنها الأسئلة باللغة العربية ، الا ان هذا الدعم ما زال في المرحلة التجريبية بيتا ، لذلك سنتعامل في هذه التطبيق مع الاسئلة باللغة الانجليزية .
 
 الان لن تواجهنا اي مشكلة في اتباع الخطوات التالية في ادخال النماذج و تدريب تطبيقنا.
 
+نضيف بعض الأسئلة الخاصة بالمسافة بين مدينتين بصيغ منوعة
+و نسمي هذا ال Intent بإسم `distanceBetween` هذا مهم جدا ، لاننا سنتعامل مع كل Intent أو إستنتاج بصورة مختلفة
+
+و نتأكد من تظليل اسماء المدن و اختيار Entity من نوع location
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.10.16%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.10.16%20PM.png)
 
+و كذلك أسئلة عن الوقت المحلي لبعض المدن
+و نسمي هذا ال Intent بإسم `timeAtPlace` 
+و أيضا و نتأكد من تظليل اسماء المدن و اختيار Entity من نوع location
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.19.26%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.19.26%20PM.png)
+
+
+تدريب التطبيق على استنتاج مغزى الأسئلة يستغرق بضع ثواني الى بضع دقائق بعد ضفط زر
+"Train Your App"
+إنتظر حتى تتم علمية التدريب و من ثم 
+بإمكانك مراجعة ذلك من قسم ال intent و قسم الEntities من على يسار القائمة
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.20.38%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.20.38%20PM.png)
+
+كما يمكنك مراجعة 
+كافة النماذج التي تم التدريب عليها من قسم Utterance من القائمة على الجهة اليسرى
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.22.59%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.22.59%20PM.png)
+
+[<img src="_" width="30%"/>](_)
+
 [<img src="_" width="30%"/>](_)
 
 [<img src="_" width="30%"/>](_)
 
+[<img src="_" width="30%"/>](_)
 
 [<img src="_" width="30%"/>](_)
 
+[<img src="_" width="30%"/>](_)
 
-[<img src="_" width="30%"/>](_)
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png)
 
 (Step by step screen shots)
 
 تقوم wit.ai ايضا بتخزين سجل كل الاسئلة التي سـالها العملاء في السابق و كذلك الاستنتاجات من تلك الاسئلة ، وهذا مفيد جدا لاعادة تدريب تطبيقنا على wit.ai على استنتاج المقصود من تلك الاسئلة الشائعة.
 
-Screenshots showing where to find understandings to retrain them
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png)
 
 كل ما نحتاجه الان  من wit.ai هو الحصول على الرمز السري الذي يسمح لنا باستخدام التطبيق الذي أنشأناه توا من صفحة Settings
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.23.21%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.23.21%20PM.png)
 
 ***
 
