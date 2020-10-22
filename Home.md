@@ -158,10 +158,22 @@ https://developers.facebook.com/apps/
 
 
 
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
 
 صور انشاء التطبيق
 
 صور لانشاء ال page token
+
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
 
 ***
 
@@ -265,6 +277,12 @@ https://developers.facebook.com/apps/
 <div dir="rtl">
 
 
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
 
 (رسم يشرح كل عناصر التطبيق مجتمعة)
 
