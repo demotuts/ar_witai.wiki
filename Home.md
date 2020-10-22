@@ -113,22 +113,6 @@
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.22.59%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.22.59%20PM.png)
 
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png)
-
-(Step by step screen shots)
-
 تقوم wit.ai ايضا بتخزين سجل كل الاسئلة التي سـالها العملاء في السابق و كذلك الاستنتاجات من تلك الاسئلة ، وهذا مفيد جدا لاعادة تدريب تطبيقنا على wit.ai على استنتاج المقصود من تلك الاسئلة الشائعة.
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%202.24.37%20PM.png)
@@ -152,6 +136,11 @@ https://www.facebook.com/pages/creation
 
 facebook creation page image
 
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+
 ***
 
 ### 3. تهيئة تطبيق على فيسبوك للرد على محادثات ال Messenger
@@ -160,10 +149,15 @@ facebook creation page image
 
 لاحظ ان wit.ai يمكن ربطها بصفحة في موقع سفريات السلامة على الانترنت او بتطبيقاتها الهاتفية ، لكننا اخترنا لهذه المقالة ربط wit.ai ب Messenger فيسبوك لسهولة عمل ذلك فنحن لن نحتاج تهيئة استضافة للموقع سفريات السلامة او لن نحتاج الى صنع تطبيق هاتف لاجل الاجابة على اسئلة العملاء ، كما انه بسبب انتشار استخدام فيسبوك فأن اكثر العملاء بامكانهم التواصل مع سفريات السلامة عبر ال Messenger
 
-![أنشاء تطبيق على فيسبوك](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.29.38%20PM.png)
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.29.38%20PM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.29.38%20PM.png)
+
 
 لإنشاء هذا التطبيق اتجه الى 
 https://developers.facebook.com/apps/
+
+
+
 
 صور انشاء التطبيق
 
@@ -340,13 +334,23 @@ https://glitch.com/~few-quintessential-horesradish
 
 اضغط على مشروعك  الجديد لفتحه ، و اضغط على Share بالجهة اليسرى من الصفحة
 
-صورة للشاشة
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
 
 اختار "Live App" هذا عنوان تطبيقك الذ تريد ربطه مع فيسبوك
  نتجه الان الى فيسبوك و الى اعدادات تطبيقنا هناك و تحت عنوان Messenger و تحت settings
 و نختار اضافة webhook
 
-صورة للشاشة
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
 
 نلصق العنوان الذي نسخناه من تطبيق glitch.com و نلصقه هنا , لكن نضيف كلمة "/webhook" الى نهاية العنوان، كي يبدوا كما هو في الصورة ، لكن تذكر ان عنوان تطبيق glitch الخاص بك  سيكون مختلفا عن العنوان اعلاه ، تذكر ان تستخدم عناوانك الذي نشخته من glitch
  في المساحة السفلى ادخل كلمة `verifytoken` و هي كلمة اخترناها عشوائيا ، لكن يجب ان تطابق ما سنضيفه لاحقا في ملف الاعدادات في تطبيق glitch
@@ -379,7 +383,12 @@ What's the time in Tunis
 
 نستطيع ان نعزد الى wit.ai و نراجع جميع الأسئلة التي وصلت للروبوت ، و نستطيع تحسين الأجابات
 
-صور للشاشة
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
 
 > مبروك! لقد طورت للتو روبوت دردشة و ربطته مع فيسبوك Messenger
 
