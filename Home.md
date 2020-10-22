@@ -2,10 +2,7 @@
 
 # روبوت دردشة باستخدام wit.ai    
 
-[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png" width="480"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png)
-
-
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png =480x)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png)
 
 ## المستوى :
  متوسط
@@ -45,23 +42,24 @@
 دون استخدام اداة ذكاء اصطناعي مثل wit.ai ، لكن ماذا سيحدث ان سأل العميل "كم كيلو متر بين مسقط و الكويت؟" او ماذا يحدث ان سأل نفس السؤال بلغة اخرى؟
 هنا يأتي دور الذكاء الاصطناعي في تحليل جمل العميل المكتوبة او المنطوقة ، و استخدام الذكاء الاصطناعي القابل للتدريب في فهم الجمل المشابهة ، و بعدة لغات ، و تصنيفها اذا ما كانت سؤال عن مكان او زمان او درجة حرارة .. الخ، لمساعدتك في طلب الاجابة الصحيحة . حيث يمكنك ربط wit.ai بنظام البيع مثلا للإجابة على أسئلة من قبيل "كم سعر التذكرة من مسقط الى الكويت؟"
 
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png)
 
 كما يمكنك تدريب النظام لزيادة دقة فهمه لما يقصده السائل، كما سيرد معنا لاحقا في هذه المقالة.
 خدمةwit.ai مجانية و متاحة للجميع.
 
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%207.37.04%20PM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%207.37.04%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%207.37.04%20PM.png)
 
 بعد ان تسجل حسابا في خدمة wit.ai اشرع في إنشاء تطبيق جديد "New App"
 
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.05.30%20PM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.05.30%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-20%20at%209.05.30%20PM.png)
+
 اختر اسما لتطبيقك ، كل ما يهم انه اسم لم يستخدم من قبل على منصة wit.ai و بالحروف اللاتينية
 
 (صورة للشاشة)
 ستظهر صفحة "Train Your App"
 هنا سنقوم بتدريب التطبيق على العبارات التي نتوقع ان يستخدمها العملاء في أسئلتهم Utterances
 
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.29.46%20AM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.29.46%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.29.46%20AM.png)
 
 لكي نفهم معا هذه الصفحة لنراجع معا ما هو هدفنا هنا ، نحن نريد ان "ندرب" wit.ai  على ان يتعرف على  ما يكتبه او ينطقه العميل ، و يستنتج ما الذي يقصده العميل ، هل يسأل عن الوقت ، هل يسأل عن مسافة؟ كما يستخلص التفاصيل التي تجعل من بحثنا عن اجابة اكثر دقة. إذا كما نرى في الرسم التوضيحي اعلاه :
 
@@ -74,16 +72,18 @@
 ### _**Entities**_
   و هي التفاصيل ، مسقط هي  Entity من نوع "موقع جغرافي" ، و كذلك "الكويت" هي Entity و من نوع "موقع".
 
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.51%20AM.png)
 
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.51%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.51%20AM.png)
 
-https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.32.58%20AM.png)
 
 هكذا عرفنا ما تحتاجه منصة wit.ai كي تتدرب على فهم أسئلة العملاء ، بالطبع كلما زادت النماذج التي ندخلها لتدريب التطبيق كلما زادت قدرة تطبيق wit.ai على استنتاج ما يقصده العميل. 
 
 ملاحظة : منصة wit.ai تدعم اكثر من ١٣٠ لغة من ضمنها الأسئلة باللغة العربية ، الا ان هذا الدعم ما زال في المرحلة التجريبية بيتا ، لذلك سنتعامل في هذه التطبيق مع الاسئلة باللغة الانجليزية .
 
 الان لن تواجهنا اي مشكلة في اتباع الخطوات التالية في ادخال النماذج و تدريب تطبيقنا.
+
+[<img src="_" width="30%"/>](_)
 
 (Step by step screen shots)
 
