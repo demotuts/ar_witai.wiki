@@ -3,13 +3,17 @@
 # روبوت دردشة باستخدام wit.ai    
 
 
-### المستوى : متوسط
+### المستوى :
+ متوسط
 ### ألمتطلبات : 
 
-لا يتطلب اي خبرة سابقة في مجال روبوتات الدردشة
-1. حساب على Facebook.com
-1. حساب على wit.ai
-1. حساب على glitch.com 
+> لا يتطلب اي خبرة سابقة في مجال روبوتات الدردشة
+> و لا حتى في مجال البرمجة
+
+1. حساب على  [Facebook.com](http://facebook.com/) 
+2. حساب على  [wit.ai](http://wit.ai/) 
+3. حساب على  [glitch.com](http://glitch.com/)  
+
 
 ### الأهداف : 
 في هذه المقالة ستتعلم و بصورة سهلة و لا تتطلب اي خبرة سابقة طريقة تجهيز روبوت دردشة  باستخدام منصة wit.ai 
@@ -29,7 +33,8 @@
 
 ***
 
-1. إنشاء روبوت الى على منصة wit.ai
+### 1. إنشاء روبوت الى على منصة wit.ai
+
 ما فائدة wit.ai هنا ؟ 
 
 من السهل ان نصنع روبوتا يرد على سؤال واحد مثل "ما هي المسافة من مسقط الى الكويت"
@@ -76,8 +81,12 @@ Screenshots showing where to find understandings to retrain them
 
 كل ما نحتاجه الان  من wit.ai هو الحصول على الرمز السري الذي يسمح لنا باستخدام التطبيق الذي أنشأناه توا من صفحة Settings
 
-2. إنشاء صفحة على فيسبوك
+***
+
+### 2. إنشاء صفحة على فيسبوك
+
 ما فائدة هذه الخطوة؟
+
 كي يتمكن عملاء سفريات السلامة التواصل معنا بواسطة ال messenger سنحتاج لإنشاء صفحة خاصة بسفريات السلامة على فيسبوم (لن نقوم بإنشاء حساب شخصي جديد ان كنت من مستخدمي فيسبوك ، بل سنشئ صفحة جديدة تحت حسابك فيسبوك الخاص بك) عندها سيتمكن العملاء من ارسال استفساراتهم الى سفريات السلامة عبر ال messenger الخاص بصفحتها
 
 لأنشاء صفحة على فيسبوك اتجه لهذا العنوان 
@@ -87,9 +96,13 @@ https://www.facebook.com/pages/creation
 
 facebook creation page image
 
-3. تهيئة تطبيق على فيسبوك للرد على محادثات ال Messenger
+***
+
+### 3. تهيئة تطبيق على فيسبوك للرد على محادثات ال Messenger
+
 ما فائدة هذه الخطوة؟
-لاحظ ان wit.ai يمكن ربطها بصفحة في موقع سفريات السلامة على الانترنت او بتطبيقاتها الهاتفية ، لكننا اخترنا لهذه المقالة ربط wit.ai ب Messenger فيسبوك لسهولة عمل ذلك فنحن لن نحتاج تهيئة استضافة للموقع سفريات السلامة او لن نحتاج الى صنع تطبيق هاتف لاجل الاجابة على اسئلة العملاء ، كما انه بسبب انتشار استخدام فيسبوك فأن اكثر العملاء بامكانهم التواصل مع سفريات السلامة عبر ال messenger
+
+لاحظ ان wit.ai يمكن ربطها بصفحة في موقع سفريات السلامة على الانترنت او بتطبيقاتها الهاتفية ، لكننا اخترنا لهذه المقالة ربط wit.ai ب Messenger فيسبوك لسهولة عمل ذلك فنحن لن نحتاج تهيئة استضافة للموقع سفريات السلامة او لن نحتاج الى صنع تطبيق هاتف لاجل الاجابة على اسئلة العملاء ، كما انه بسبب انتشار استخدام فيسبوك فأن اكثر العملاء بامكانهم التواصل مع سفريات السلامة عبر ال Messenger
 
 لإنشاء هذا التطبيق اتجه الى 
 https://developers.facebook.com/apps/
@@ -98,102 +111,106 @@ https://developers.facebook.com/apps/
 
 صور لانشاء ال page token
 
-4. نسخ و لصق تطبيق على منصة glitch.com لربط الروبوت مع ال Messenger
+***
+
+### 4. نسخ و لصق تطبيق على منصة glitch.com لربط الروبوت مع ال Messenger
+
 ما فائدة هذه الخطوة؟
+
 في الخطوة ١ اعلاه استخدمنا wit.ai للتعرف على ما يقصده العميل و ترجمة ذلك الى مخرجات يمكننا استخدامها في البحث عن اجابة لسؤال العميل . wit.ai لا تعرف الاجابة ، هي فقط تترجم لنا سؤال العميل .
 فمثلا حين يسأل العميل عن "المسافة بين بيروت و عمان" ، تعطينا wit.ai  مخرجات مفادها ان العميل يبحث عن مسافة بين موقعين ، و انه ذكر مدينتين هما "مسقط" و "الكويت" ، كما تشمل المخرجات خط الطول و العرض لكل مدينة.
-
-{
-    "text": "What's the distance between Beirut and Amman?",
-    "intents": [
-        {
-            "id": "340263910599935",
-            "name": "distanceBetween",
-            "confidence": 0.97
-        }
-    ],
-    "entities": {
-        "wit$location:location": [
-            {
-                "id": "3487207574650572",
-                "name": "wit$location",
-                "role": "location",
-                "start": 28,
-                "end": 34,
-                "body": "Beirut",
-                "confidence": 0.9195,
-                "entities": [],
-                "resolved": {
-                    "values": [
-                        {
-                            "name": "Beirut",
-                            "domain": "locality",
-                            "coords": {
-                                "lat": 33.89331817627,
-                                "long": 35.501571655273
-                            },
-                            "timezone": "Asia/Beirut",
-                            "external": {
-                                "geonames": "276781",
-                                "wikidata": "Q3820",
-                                "wikipedia": "Beirut"
-                            },
-                            "attributes": {}
-                        }
-                    ]
-                },
-                "type": "resolved"
-            },
-            {
-                "id": "3487207574650572",
-                "name": "wit$location",
-                "role": "location",
-                "start": 39,
-                "end": 44,
-                "body": "Amman",
-                "confidence": 0.9328,
-                "entities": [],
-                "resolved": {
-                    "values": [
-                        {
-                            "name": "Amman",
-                            "domain": "locality",
-                            "coords": {
-                                "lat": 31.955219268799,
-                                "long": 35.945030212402
-                            },
-                            "timezone": "Asia/Amman",
-                            "external": {
-                                "geonames": "250441",
-                                "wikidata": "Q3805",
-                                "wikipedia": "Amman"
-                            },
-                            "attributes": {}
-                        },
-                        {
-                            "name": "Amman Governorate",
-                            "domain": "region",
-                            "coords": {
-                                "lat": 31.583690643311,
-                                "long": 36.333351135254
-                            },
-                            "timezone": "Asia/Amman",
-                            "external": {
-                                "geonames": "250439",
-                                "wikidata": "Q472788",
-                                "wikipedia": "Amman Governorate"
-                            },
-                            "attributes": {}
-                        }
-                    ]
-                },
-                "type": "resolved"
-            }
-        ]
-    },
-    "traits": {}
-}
-
+</div>
+`{`
+    `"text": "What's the distance between Beirut and Amman?",`
+    `"intents": [`
+        `{`
+            `"id": "340263910599935",`
+            `"name": "distanceBetween",`
+            `"confidence": 0.97`
+        `}`
+    `],`
+    `"entities": {`
+        `"wit$location:location": [`
+            `{`
+                `"id": "3487207574650572",`
+                `"name": "wit$location",`
+                `"role": "location",`
+                `"start": 28,`
+                `"end": 34,`
+                `"body": "Beirut",`
+                `"confidence": 0.9195,`
+                `"entities": [],`
+                `"resolved": {`
+                    `"values": [`
+                        `{`
+                            `"name": "Beirut",`
+                            `"domain": "locality",`
+                            `"coords": {`
+                                `"lat": 33.89331817627,`
+                                `"long": 35.501571655273`
+                            `},`
+                            `"timezone": "Asia/Beirut",`
+                            `"external": {`
+                                `"geonames": "276781",`
+                                `"wikidata": "Q3820",`
+                                `"wikipedia": "Beirut"`
+                            `},`
+                            `"attributes": {}`
+                        `}`
+                    `]`
+                `},`
+                `"type": "resolved"`
+            `},`
+            `{`
+                `"id": "3487207574650572",`
+                `"name": "wit$location",`
+                `"role": "location",`
+                `"start": 39,`
+                `"end": 44,`
+                `"body": "Amman",`
+                `"confidence": 0.9328,`
+                `"entities": [],`
+                `"resolved": {`
+                    `"values": [`
+                        `{`
+                            `"name": "Amman",`
+                            `"domain": "locality",`
+                            `"coords": {`
+                                `"lat": 31.955219268799,`
+                                `"long": 35.945030212402`
+                            `},`
+                            `"timezone": "Asia/Amman",`
+                            `"external": {`
+                                `"geonames": "250441",`
+                                `"wikidata": "Q3805",`
+                                `"wikipedia": "Amman"`
+                            `},`
+                            `"attributes": {}`
+                        `},`
+                        `{`
+                            `"name": "Amman Governorate",`
+                            `"domain": "region",`
+                            `"coords": {`
+                                `"lat": 31.583690643311,`
+                                `"long": 36.333351135254`
+                            `},`
+                            `"timezone": "Asia/Amman",`
+                            `"external": {`
+                                `"geonames": "250439",`
+                                `"wikidata": "Q472788",`
+                                `"wikipedia": "Amman Governorate"`
+                            `},`
+                            `"attributes": {}`
+                        `}`
+                    `]`
+                `},`
+                `"type": "resolved"`
+            `}`
+        `]`
+    `},`
+    `"traits": {}`
+`}`
+<div dir="rtl">
 
 
 
@@ -205,58 +222,61 @@ https://developers.facebook.com/apps/
 
 
 التطبيق ايضا يستخدم المخرجات من الاسئلة الخاصة بالوقت مثل "ما هو الوقت الان في تونس؟" لطلب التوقيت المحلي تلقائيا من من خدمة التوقيت من موقع.
+</div>
+`{`
+    `"text": "What's the time in Tunis?",`
+    `"intents": [`
+        `{`
+            `"id": "3303593069738308",`
+            `"name": "timeAtPlace",`
+            `"confidence": 0.9944`
+        `}`
+    `],`
+    `"entities": {`
+        `"wit$location:location": [`
+            `{`
+                `"id": "3487207574650572",`
+                `"name": "wit$location",`
+                `"role": "location",`
+                `"start": 19,`
+                `"end": 24,`
+                `"body": "Tunis",`
+                `"confidence": 0.9342,`
+                `"entities": [],`
+                `"resolved": {`
+                    `"values": [`
+                        `{`
+                            `"name": "Tunis",`
+                            `"domain": "locality",`
+                            `"coords": {`
+                                `"lat": 36.818969726562,`
+                                `"long": 10.165789604187`
+                            `},`
+                            `"timezone": "Africa/Tunis",`
+                            `"external": {`
+                                `"geonames": "2464470",`
+                                `"wikidata": "Q3572",`
+                                `"wikipedia": "Tunis"`
+                            `},`
+                            `"attributes": {}`
+                        `}`
+                    `]`
+                `},`
+                `"type": "resolved"`
+            `}`
+        `]`
+    `},`
+    `"traits": {}`
+`}`
 
-{
-    "text": "What's the time in Tunis?",
-    "intents": [
-        {
-            "id": "3303593069738308",
-            "name": "timeAtPlace",
-            "confidence": 0.9944
-        }
-    ],
-    "entities": {
-        "wit$location:location": [
-            {
-                "id": "3487207574650572",
-                "name": "wit$location",
-                "role": "location",
-                "start": 19,
-                "end": 24,
-                "body": "Tunis",
-                "confidence": 0.9342,
-                "entities": [],
-                "resolved": {
-                    "values": [
-                        {
-                            "name": "Tunis",
-                            "domain": "locality",
-                            "coords": {
-                                "lat": 36.818969726562,
-                                "long": 10.165789604187
-                            },
-                            "timezone": "Africa/Tunis",
-                            "external": {
-                                "geonames": "2464470",
-                                "wikidata": "Q3572",
-                                "wikipedia": "Tunis"
-                            },
-                            "attributes": {}
-                        }
-                    ]
-                },
-                "type": "resolved"
-            }
-        ]
-    },
-    "traits": {}
-}
-
-
+<div dir="rtl">
 فقط توجه الى صفحة المشروع
+
 https://glitch.com/~few-quintessential-horesradish
-هو باختصار مشروع مبرمج بلغة Node.JS
-اذا لم تسجل دخول ، سجل دخولك لمنصة glitch ، كي تنسخ هذا التطبيق و تستخدمه فقط اضغط على زر "RemixYour Own" 
+
+هو باختصار مشروع مبرمج بلغة `Node.JS`
+
+اذا لم تسجل دخول ، سجل دخولك لمنصة glitch ، كي تنسخ هذا التطبيق و تستخدمه فقط اضغط على زر "Remix Your Own" 
 و ستقوم المنصة تلقائيا بنسخ المشروع و اضافته الى حسابك و إنشاء عنوان انترنت جديد له ، سيستغرق ذلك بضع دقائق
 
 
@@ -271,23 +291,25 @@ https://glitch.com/~few-quintessential-horesradish
 صورة للشاشة
 
 نلصق العنزان الذي نسخناه من تطبيق glitch.com و نلصقه هنا , لكن نضيف كلمة "/webhook" الى نهاية العنوان، كي يبدوا كما هو في الصورة ، لكن تذكر ان عنوان تطبيق glitch الخاص بك  سيكون مختلفا عن العنوان اعلاه ، تذكر ان تستخدم عناوانك الذي نشخته من glitch
- في المساحة السفلى ادخل كلمة verifytoken و هي كلمة اخترناها عشوائيا ، لكن يجب ان تطابق ما سنضيفه لاحقا في ملف الاعدادات في تطبيق glitch
+ في المساحة السفلى ادخل كلمة `verifytoken` و هي كلمة اخترناها عشوائيا ، لكن يجب ان تطابق ما سنضيفه لاحقا في ملف الاعدادات في تطبيق glitch
 
 الان فيسبوك Messanger  يعرف الى اين يمرر الأسئلة الواردة
 
 بالعودة الى التطبيق في موقع glitch.com
- اختار من القائمة اليسرى ملف "env" و هو الملف الخاص بالاعدادات
+ اختار من القائمة اليسرى ملف ".env" و هو الملف الخاص بالاعدادات
 
 بعد نسخ التطبيق ستحتاج الى تخصصه ليعمل مع العناصر الاخرى التي جهزتها سابقا ، فقط سنضيف اليه :
-- كلمة سرية لتأكيد الرمز FB_VERIFY_TOKEN ، يمكن ان تكون اي جملة ، اخترنا هنا هنا ان تكون verifytoken
--  WIT_TOKEN الرمز من wit.ai ، نحصل عليها من صفحة settings من wit.ai
-صورة شاشة
-- FB_APP_SECRET الرمز السري لتطبيق فيسبوك الذي أنشأناه في الخطوة رقم ٣ 
-صور للشاشة تظهر جميع الخطوات
-- FB_PAGE_TOKEN الرمز السري لصفحة facebook المرتبطة بالتطبيق الذ أنشأناف في الخطوة رقم ٣
-صور للشاشة تظهر جميع الخطوات
+*  كلمة سرية لتأكيد الرمز FB_VERIFY_TOKEN ، يمكن ان تكون اي جملة ، لكننا في الخطوة السابقة اخترنا في تطبيق فيسبوك ان تكون `verifytoken`
+*  WIT_TOKEN الرمز من wit.ai ، نحصل عليها من صفحة settings من wit.ai
+* صورة شاشة
+*  FB_APP_SECRET الرمز السري لتطبيق فيسبوك الذي أنشأناه في الخطوة رقم ٣ 
+* صور للشاشة تظهر جميع الخطوات
+*  FB_PAGE_TOKEN الرمز السري لصفحة facebook المرتبطة بالتطبيق الذ أنشأناف في الخطوة رقم ٣
+* صور للشاشة تظهر جميع الخطوات
 
-5. اختبار الربوت باستخدام Facebook messenger
+***
+
+### 5. اختبار الربوت باستخدام Facebook messenger
 الان و بعد ان قمت بكل هذا المجهود ، بامكانك قطف ثماره
 ارجع الى صفحة Facebook التي أنشأتها و اضغط على "View As Visitor"
 و سيظهر لك زر المحادثة باستخدام Messenger
@@ -295,15 +317,15 @@ https://glitch.com/~few-quintessential-horesradish
 What's the distance between Beirut and Amman
 أو إسأل عن الوقت في تونس
 What's the time in Tunis
-تذكر فقط ان المدن المتوفرة محدودة في هذا التطبيق
+> تذكر فقط ان المدن المتوفرة محدودة في هذا التطبيق
 
 نستطيع ان نعزد الى wit.ai و نراجع جميع الأسئلة التي وصلت للروبوت ، و نستطيع تحسين الأجابات
 
 صور للشاشة
 
-مبروك! لقد طورت للتو روبوت دردشة و ربطته مع فيسبوك Messenger
+> مبروك! لقد طورت للتو روبوت دردشة و ربطته مع فيسبوك Messenger
 
-اضافات اختيارية للروبوت 
+### اضافات اختيارية للروبوت 
 بامكانك تطوير هذا الروبوت باستخدامه للتواصل مع عملائك على تويتر ، تليجرام او اي منصة اخرى
 كما تتمتع روبوتات wit.ai بخاصية الاستجابة الازامرالصوتية ، بدلا من كتابة الرسائل النصية.
 
