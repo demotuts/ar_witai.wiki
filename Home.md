@@ -2,7 +2,10 @@
 
 # روبوت دردشة باستخدام wit.ai    
 
-![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png" width="480"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png)
+
+
+![](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.45.28%20PM.png =480x)
 
 ## المستوى :
  متوسط
