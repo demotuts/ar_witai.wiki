@@ -187,29 +187,6 @@ https://developers.facebook.com/apps/
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.19.53%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.19.53%20PM.png)
 
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-
-صور انشاء التطبيق
-
-صور لانشاء ال page token
-
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
 
 ***
 
@@ -219,108 +196,108 @@ https://developers.facebook.com/apps/
 
 في الخطوة ١ اعلاه استخدمنا wit.ai للتعرف على ما يقصده العميل و ترجمة ذلك الى مخرجات يمكننا استخدامها في البحث عن اجابة لسؤال العميل . wit.ai لا تعرف الاجابة ، هي فقط تترجم لنا سؤال العميل .
 فمثلا حين يسأل العميل عن "المسافة بين بيروت و عمان" ، تعطينا wit.ai  مخرجات مفادها ان العميل يبحث عن مسافة بين موقعين ، و انه ذكر مدينتين هما "مسقط" و "الكويت" ، كما تشمل المخرجات خط الطول و العرض لكل مدينة.
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png)
+
+
 </div>
-`{`
-    `"text": "What's the distance between Beirut and Amman?",`
-    `"intents": [`
-        `{`
-            `"id": "340263910599935",`
-            `"name": "distanceBetween",`
-            `"confidence": 0.97`
-        `}`
-    `],`
-    `"entities": {`
-        `"wit$location:location": [`
-            `{`
-                `"id": "3487207574650572",`
-                `"name": "wit$location",`
-                `"role": "location",`
-                `"start": 28,`
-                `"end": 34,`
-                `"body": "Beirut",`
-                `"confidence": 0.9195,`
-                `"entities": [],`
-                `"resolved": {`
-                    `"values": [`
-                        `{`
-                            `"name": "Beirut",`
-                            `"domain": "locality",`
-                            `"coords": {`
-                                `"lat": 33.89331817627,`
-                                `"long": 35.501571655273`
-                            `},`
-                            `"timezone": "Asia/Beirut",`
-                            `"external": {`
-                                `"geonames": "276781",`
-                                `"wikidata": "Q3820",`
-                                `"wikipedia": "Beirut"`
-                            `},`
-                            `"attributes": {}`
-                        `}`
-                    `]`
-                `},`
-                `"type": "resolved"`
-            `},`
-            `{`
-                `"id": "3487207574650572",`
-                `"name": "wit$location",`
-                `"role": "location",`
-                `"start": 39,`
-                `"end": 44,`
-                `"body": "Amman",`
-                `"confidence": 0.9328,`
-                `"entities": [],`
-                `"resolved": {`
-                    `"values": [`
-                        `{`
-                            `"name": "Amman",`
-                            `"domain": "locality",`
-                            `"coords": {`
-                                `"lat": 31.955219268799,`
-                                `"long": 35.945030212402`
-                            `},`
-                            `"timezone": "Asia/Amman",`
-                            `"external": {`
-                                `"geonames": "250441",`
-                                `"wikidata": "Q3805",`
-                                `"wikipedia": "Amman"`
-                            `},`
-                            `"attributes": {}`
-                        `},`
-                        `{`
-                            `"name": "Amman Governorate",`
-                            `"domain": "region",`
-                            `"coords": {`
-                                `"lat": 31.583690643311,`
-                                `"long": 36.333351135254`
-                            `},`
-                            `"timezone": "Asia/Amman",`
-                            `"external": {`
-                                `"geonames": "250439",`
-                                `"wikidata": "Q472788",`
-                                `"wikipedia": "Amman Governorate"`
-                            `},`
-                            `"attributes": {}`
-                        `}`
-                    `]`
-                `},`
-                `"type": "resolved"`
-            `}`
-        `]`
-    `},`
-    `"traits": {}`
-`}`
+
+```
+{
+    "text": "What's the distance between Beirut and Amman?",
+    "intents": [
+        {
+            "id": "340263910599935",
+            "name": "distanceBetween",
+            "confidence": 0.97
+        }
+    ],
+    "entities": {
+        "wit$location:location": [
+            {
+                "id": "3487207574650572",
+                "name": "wit$location",
+                "role": "location",
+                "start": 28,
+                "end": 34,
+                "body": "Beirut",
+                "confidence": 0.9195,
+                "entities": [],
+                "resolved": {
+                    "values": [
+                        {
+                            "name": "Beirut",
+                            "domain": "locality",
+                            "coords": {
+                                "lat": 33.89331817627,
+                                "long": 35.501571655273
+                            },
+                            "timezone": "Asia/Beirut",
+                            "external": {
+                                "geonames": "276781",
+                                "wikidata": "Q3820",
+                                "wikipedia": "Beirut"
+                            },
+                            "attributes": {}
+                        }
+                    ]
+                },
+                "type": "resolved"
+            },
+            {
+                "id": "3487207574650572",
+                "name": "wit$location",
+                "role": "location",
+                "start": 39,
+                "end": 44,
+                "body": "Amman",
+                "confidence": 0.9328,
+                "entities": [],
+                "resolved": {
+                    "values": [
+                        {
+                            "name": "Amman",
+                            "domain": "locality",
+                            "coords": {
+                                "lat": 31.955219268799,
+                                "long": 35.945030212402
+                            },
+                            "timezone": "Asia/Amman",
+                            "external": {
+                                "geonames": "250441",
+                                "wikidata": "Q3805",
+                                "wikipedia": "Amman"
+                            },
+                            "attributes": {}
+                        },
+                        {
+                            "name": "Amman Governorate",
+                            "domain": "region",
+                            "coords": {
+                                "lat": 31.583690643311,
+                                "long": 36.333351135254
+                            },
+                            "timezone": "Asia/Amman",
+                            "external": {
+                                "geonames": "250439",
+                                "wikidata": "Q472788",
+                                "wikipedia": "Amman Governorate"
+                            },
+                            "attributes": {}
+                        }
+                    ]
+                },
+                "type": "resolved"
+            }
+        ]
+    },
+    "traits": {}
+}
+```
+
+
 <div dir="rtl">
 
-
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
-(رسم يشرح كل عناصر التطبيق مجتمعة)
 
 دورنا الان هو الاستفادة من تلك المخرجات في الاجابة على سؤال العميل ، بمعنى ان نحسب المسافة بين خطي الطول و العرض لكل مدينة ، لحسن الحظ كل تلك الحسابات متوفرة في التطبيق الذي ستقوم بنسخه بضغطة زر واحدة الى حسابك على منصة glitch.com 
 
@@ -329,51 +306,54 @@ https://developers.facebook.com/apps/
 
 التطبيق ايضا يستخدم المخرجات من الاسئلة الخاصة بالوقت مثل "ما هو الوقت الان في تونس؟" لطلب التوقيت المحلي تلقائيا من من خدمة التوقيت من موقع.
 </div>
-`{`
-    `"text": "What's the time in Tunis?",`
-    `"intents": [`
-        `{`
-            `"id": "3303593069738308",`
-            `"name": "timeAtPlace",`
-            `"confidence": 0.9944`
-        `}`
-    `],`
-    `"entities": {`
-        `"wit$location:location": [`
-            `{`
-                `"id": "3487207574650572",`
-                `"name": "wit$location",`
-                `"role": "location",`
-                `"start": 19,`
-                `"end": 24,`
-                `"body": "Tunis",`
-                `"confidence": 0.9342,`
-                `"entities": [],`
-                `"resolved": {`
-                    `"values": [`
-                        `{`
-                            `"name": "Tunis",`
-                            `"domain": "locality",`
-                            `"coords": {`
-                                `"lat": 36.818969726562,`
-                                `"long": 10.165789604187`
-                            `},`
-                            `"timezone": "Africa/Tunis",`
-                            `"external": {`
-                                `"geonames": "2464470",`
-                                `"wikidata": "Q3572",`
-                                `"wikipedia": "Tunis"`
-                            `},`
-                            `"attributes": {}`
-                        `}`
-                    `]`
-                `},`
-                `"type": "resolved"`
-            `}`
-        `]`
-    `},`
-    `"traits": {}`
-`}`
+
+```
+{
+    "text": "What's the time in Tunis?",
+    "intents": [
+        {
+            "id": "3303593069738308",
+            "name": "timeAtPlace",
+            "confidence": 0.9944
+        }
+    ],
+    "entities": {
+        "wit$location:location": [
+            {
+                "id": "3487207574650572",
+                "name": "wit$location",
+                "role": "location",
+                "start": 19,
+                "end": 24,
+                "body": "Tunis",
+                "confidence": 0.9342,
+                "entities": [],
+                "resolved": {
+                    "values": [
+                        {
+                            "name": "Tunis",
+                            "domain": "locality",
+                            "coords": {
+                                "lat": 36.818969726562,
+                                "long": 10.165789604187
+                            },
+                            "timezone": "Africa/Tunis",
+                            "external": {
+                                "geonames": "2464470",
+                                "wikidata": "Q3572",
+                                "wikipedia": "Tunis"
+                            },
+                            "attributes": {}
+                        }
+                    ]
+                },
+                "type": "resolved"
+            }
+        ]
+    },
+    "traits": {}
+}
+```
 
 <div dir="rtl">
 فقط توجه الى صفحة المشروع
