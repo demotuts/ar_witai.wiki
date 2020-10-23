@@ -415,23 +415,27 @@ https://glitch.com/~few-quintessential-horesradish
 ### 5. اختبار الربوت باستخدام Facebook messenger
 الان و بعد ان قمت بكل هذا المجهود ، بامكانك قطف ثماره
 ارجع الى صفحة Facebook التي أنشأتها و اضغط على "View As Visitor"
-و سيظهر لك زر المحادثة باستخدام Messenger
-اكتب سؤالا مثل : ما هي المسافة بين بيروت و عمان ، باللغة الانجليزية
-What's the distance between Beirut and Amman
-أو إسأل عن الوقت في تونس
-What's the time in Tunis
-### > تذكر فقط ان المدن المتوفرة محدودة في هذا التطبيق
-
-نستطيع ان نعود الى wit.ai و نراجع جميع الأسئلة التي وصلت للروبوت ، و نستطيع تحسين الأجابات
-
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.28.06%20PM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.28.06%20PM.png)
 
+و سيظهر لك زر المحادثة باستخدام Messenger
+
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.27.41%20PM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.27.41%20PM.png)
+
+
+اكتب سؤالا مثل : ما هي المسافة بين بيروت و عمان ، باللغة الانجليزية
+What's the distance between Beirut and Amman
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.25.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.25.37%20PM.png)
 
+أو إسأل عن الوقت في تونس
+What's the time in Tunis
+
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%208.32.06%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%208.32.06%20PM.png)
+
+### > تذكر فقط ان المدن المتوفرة محدودة في هذا التطبيق
+
+نستطيع ان نعود الى wit.ai و نراجع جميع الأسئلة التي وصلت للروبوت ، و نستطيع تحسين الأجابات
 
 ### > مبروك! لقد طورت للتو روبوت دردشة و ربطته مع فيسبوك Messenger
 
