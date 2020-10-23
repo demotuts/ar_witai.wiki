@@ -40,7 +40,7 @@
 
 من السهل ان نصنع روبوتا يرد على سؤال واحد مثل "ما هي المسافة من مسقط الى الكويت"
 دون استخدام اداة ذكاء اصطناعي مثل wit.ai ، لكن ماذا سيحدث ان سأل العميل "كم كيلو متر بين مسقط و الكويت؟" او ماذا يحدث ان سأل نفس السؤال بلغة اخرى؟
-هنا يأتي دور الذكاء الاصطناعي في تحليل جمل العميل المكتوبة او المنطوقة ، و استخدام الذكاء الاصطناعي القابل للتدريب في فهم الجمل المشابهة ، و بعدة لغات ، و تصنيفها اذا ما كانت سؤال عن مكان او زمان او درجة حرارة .. الخ، لمساعدتك في طلب الاجابة الصحيحة . حيث يمكنك ربط wit.ai بنظام البيع مثلا للإجابة على أسئلة من قبيل "كم سعر التذكرة من مسقط الى الكويت؟"
+هنا يأتي دور الذكاء الاصطناعي في تحليل جمل العميل المكتوبة او المنطوقة NLP Natural Language Processing ، و استخدام الذكاء الاصطناعي القابل للتدريب في فهم الجمل المشابهة ، و بعدة لغات ، و تصنيفها اذا ما كانت سؤال عن مكان او زمان او درجة حرارة .. الخ، لمساعدتك في طلب الاجابة الصحيحة . حيث يمكنك ربط wit.ai بنظام البيع مثلا للإجابة على أسئلة من قبيل "كم سعر التذكرة من مسقط الى الكويت؟"
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png)
 
@@ -422,14 +422,13 @@ https://glitch.com/~few-quintessential-horesradish
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.27.41%20PM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.27.41%20PM.png)
 
-
-اكتب سؤالا مثل : ما هي المسافة بين بيروت و عمان ، باللغة الانجليزية
-What's the distance between Beirut and Amman
+ إسأل مثلا عن الوقت في تونس
+What's the time in Tunis
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.25.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.25.37%20PM.png)
 
-أو إسأل عن الوقت في تونس
-What's the time in Tunis
+أو اكتب سؤالا مثل : ما هي المسافة بين بيروت و عمان ، باللغة الانجليزية
+What's the distance between Beirut and Amman
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%208.32.06%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%208.32.06%20PM.png)
 
