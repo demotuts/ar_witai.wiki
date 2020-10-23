@@ -200,6 +200,7 @@ https://developers.facebook.com/apps/
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%207.33.52%20AM.png)
 
 
+هذا نموذج للمخرجات التي نحصل عليها من السؤال أعلاه
 </div>
 
 ```
@@ -305,6 +306,11 @@ https://developers.facebook.com/apps/
 
 
 التطبيق ايضا يستخدم المخرجات من الاسئلة الخاصة بالوقت مثل "ما هو الوقت الان في تونس؟" لطلب التوقيت المحلي تلقائيا من من خدمة التوقيت من موقع.
+
+[worldtimeapi.org/api](http://worldtimeapi.org/api/)
+
+ادناه نموذج للمخرجات التي نحصل عليها من تطبيق wit.ai حينما يسأل العميل "ماهو الوقت الان في تونس؟"
+
 </div>
 
 ```
