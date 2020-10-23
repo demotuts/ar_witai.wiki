@@ -134,12 +134,9 @@ https://www.facebook.com/pages/creation
 اذا كنت من مستخدمي فيسبوك ، فكل ما ستحتاجه هو اختيار اسم فريد  للصفحة  و نبذة عنها
 اذا لم تكن مستخدمي فيسبوك فستحتاج لإنشاء حساب على فيسبوك
 
-facebook creation page image
+اضغط على زر "+" و اختار إنشاء صفحة جديدة ، أدخل الاسم الذي اخترته للصفحة و بيانات تفاصيل الصفحة
 
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
-
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.33.18%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.33.18%20AM.png)
 
 ***
 
@@ -152,17 +149,55 @@ facebook creation page image
 
 [<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.29.38%20PM.png" width="60%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-22%20at%2012.29.38%20PM.png)
 
-
 لإنشاء هذا التطبيق اتجه الى 
 https://developers.facebook.com/apps/
 
+و اضغط على "Create App"
+و أختار الاختيار الأول "Manage Business Integrations"
 
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.55.45%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.55.45%20AM.png)
+
+أختار اسم للتطبيقك على فيسبوك ، غرض التطبيق هو الوصول الى المعلومات الخاصة  بك ، أي "App Purpose" "Yourself or your own business"
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.57.24%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.57.24%20AM.png)
+
+لكل تطبيق في فيسبوك هناك رمز سري خاص بذلك التطبيق ، للحصول على هذا الرمز السري سنذهب الى قسم الاعدادات Settings , Basic
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.44.07%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.44.07%20PM.png)
+
+هناك الكثير من المنتجات المرتبطة بفيسبوك ، لكن لتطبيقنا هذه سنختار Messenger
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.58.49%20AM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2011.58.49%20AM.png)
+
+العملاء سيتواصلون معنا عبر الصفحة التي أنشأناها اعلاه ، عبر خدة الماسنجر ، لذلك نحتاج ان نربط تطبيقنا بتلك الصفحة
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.01.57%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.01.57%20PM.png)
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.03.03%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.03.03%20PM.png)
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.04.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.04.37%20PM.png)
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.05.10%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.05.10%20PM.png)
+
+لأجل إستخدام هذا التطبيق للرد على محادثات العملاء ، نحتاج لإنشاء رمز Token 
+و ذلك بالضغط على "Genrate Token"
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.05.25%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.05.25%20PM.png)
+
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.19.53%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.19.53%20PM.png)
 
 [<img src="_" width="30%"/>](_)
 
 [<img src="_" width="30%"/>](_)
 
 [<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
+[<img src="_" width="30%"/>](_)
+
 
 صور انشاء التطبيق
 
