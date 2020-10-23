@@ -366,25 +366,26 @@ https://glitch.com/~few-quintessential-horesradish
 و ستقوم المنصة تلقائيا بنسخ المشروع و اضافته الى حسابك و إنشاء عنوان انترنت جديد له ، سيستغرق ذلك بضع دقائق
 
 
-اضغط على مشروعك  الجديد لفتحه ، و اضغط على Share بالجهة اليسرى من الصفحة
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.24.59%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.24.59%20PM.png)
 
+بإمكانك الان فتح التطبيق الذي نسخته من داخل حسابك على glitch 
 
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.34.15%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.34.15%20PM.png)
 
-[<img src="_" width="30%"/>](_)
+اضغط على Share بالجهة اليسرى من الصفحة
 
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.45.33%20PM%20copy.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.45.33%20PM%20copy.png)
 
-اختار "Live App" هذا عنوان تطبيقك الذ تريد ربطه مع فيسبوك
+اختار "Live App" هذا كان عنوان تطبيقك الذي تريد ربطه مع فيسبوك
  نتجه الان الى فيسبوك و الى اعدادات تطبيقنا هناك و تحت عنوان Messenger و تحت settings
 و نختار اضافة webhook
+"Add Callback URL"
 
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.46.07%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.46.07%20PM.png)
 
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.46.49%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.46.49%20PM.png)
 
-[<img src="_" width="30%"/>](_)
-
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.48.41%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%2012.48.41%20PM.png)
 
 نلصق العنوان الذي نسخناه من تطبيق glitch.com و نلصقه هنا , لكن نضيف كلمة "/webhook" الى نهاية العنوان، كي يبدوا كما هو في الصورة ، لكن تذكر ان عنوان تطبيق glitch الخاص بك  سيكون مختلفا عن العنوان اعلاه ، تذكر ان تستخدم عناوانك الذي نشخته من glitch
  في المساحة السفلى ادخل كلمة `verifytoken` و هي كلمة اخترناها عشوائيا ، لكن يجب ان تطابق ما سنضيفه لاحقا في ملف الاعدادات في تطبيق glitch
@@ -413,18 +414,20 @@ https://glitch.com/~few-quintessential-horesradish
 What's the distance between Beirut and Amman
 أو إسأل عن الوقت في تونس
 What's the time in Tunis
-> تذكر فقط ان المدن المتوفرة محدودة في هذا التطبيق
+### > تذكر فقط ان المدن المتوفرة محدودة في هذا التطبيق
 
-نستطيع ان نعزد الى wit.ai و نراجع جميع الأسئلة التي وصلت للروبوت ، و نستطيع تحسين الأجابات
+نستطيع ان نعود الى wit.ai و نراجع جميع الأسئلة التي وصلت للروبوت ، و نستطيع تحسين الأجابات
 
 
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.28.06%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.28.06%20PM.png)
 
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.27.41%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.27.41%20PM.png)
 
-[<img src="_" width="30%"/>](_)
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.25.37%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%201.25.37%20PM.png)
 
-> مبروك! لقد طورت للتو روبوت دردشة و ربطته مع فيسبوك Messenger
+[<img src="https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%208.32.06%20PM.png" width="30%"/>](https://storage.googleapis.com/assets2020/Screen%20Shot%202020-10-21%20at%208.32.06%20PM.png)
+
+### > مبروك! لقد طورت للتو روبوت دردشة و ربطته مع فيسبوك Messenger
 
 ### اضافات اختيارية للروبوت 
 بامكانك تطوير هذا الروبوت باستخدامه للتواصل مع عملائك على تويتر ، تليجرام او اي منصة اخرى
